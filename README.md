@@ -68,7 +68,7 @@ A health-tech platform providing PCOS risk prediction, menstrual cycle forecasti
 
 # 🌟 Open Source Contributions
 
-Contributed to **MissionSakhi** through multiple merged pull requests during HackOFiesta.
+Contributed to **MissionSakhi** through multiple merged pull requests during FOSS Weekend.
 
 - ✅ Merged PR #22
 - ✅ Merged PR #23
