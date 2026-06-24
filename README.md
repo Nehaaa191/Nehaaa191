@@ -59,6 +59,7 @@ A health-tech platform providing PCOS risk prediction, menstrual cycle forecasti
 
 # 💡 Competitive Programming
 
+- 🏆 Winner, Girls Track — Code Arena (IIIT Lucknow Technical Fest)
 - 🏅 CodeChef Highest Rating: **1390**
 - 🏅 Codeforces Highest Rating: **912**
 - 🧩 Solved **500+ algorithmic problems**
