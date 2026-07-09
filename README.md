@@ -146,6 +146,6 @@ Contributed to **MissionSakhi** through multiple merged pull requests during FOS
 
 ---
 
-### ✨ Developer Quote
+### ✨ Well?
 
-> Building AI-powered solutions, learning every day, and turning ideas into products.
+ Git it ^_^
