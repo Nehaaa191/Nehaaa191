@@ -76,7 +76,30 @@ Contributed to **MissionSakhi** through multiple merged pull requests during FOS
 - ✅ Merged PR #25
 
 ---
+---
 
+# 🏆 Certifications & Achievements
+
+<p align="center">
+  <a href="https://www.namespace.world/credentials/badges/6ef0aFLLvpXB" target="_blank">
+    <img src="https://gvwkdvpdmjagdbincqmu.supabase.co/storage/v1/object/public/public-assets/credentials/templates/89f0c589-ef3d-414f-9a36-eda3feaa74c9.png"
+         alt="HACKHAZARDS '26 Registered"
+         width="220">
+  </a>
+</p>
+
+<p align="center">
+  <b>🛡️ HACKHAZARDS '26 Registered</b><br>
+  <sub>Verified Credential • Issued by Namespace</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.namespace.world/credentials/badges/6ef0aFLLvpXB">
+    🔗 View Verified Credential
+  </a>
+</p>
+
+---
 # 🛠️ Tech Stack
 
 ### Languages
