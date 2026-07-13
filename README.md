@@ -45,17 +45,6 @@ A complete travel booking platform featuring destination management, package boo
 
 ---
 
-### 🔹 HerLife — AI-Powered Women's Health Platform
-
-A health-tech platform providing PCOS risk prediction, menstrual cycle forecasting, wellness tracking, and personalized health dashboards.
-
-**Tech Stack:** Next.js, TypeScript, Flask, Supabase, XGBoost, Scikit-Learn
-
-🔗 **[Live Demo](https://herlife.vercel.app/)**
-
-🔗 **[Repository](https://github.com/Nehaaa191/HerLife_HOF)**
-
----
 
 # 💡 Competitive Programming
 
