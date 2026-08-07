@@ -49,8 +49,8 @@ A complete travel booking platform featuring destination management, package boo
 # 💡 Competitive Programming
 
 - 🏆 Winner, Girls Track — Code Arena (IIIT Lucknow Technical Fest)
-- ⭐ CodeChef: **2★ (Highest Rating: 1406)**
-- 🏅 Codeforces Highest Rating: **912**
+- ⭐ CodeChef: **2★ (Highest Rating: 1431)**
+- 🏅 Codeforces Highest Rating: **971**
 - 🧩 Solved **500+ algorithmic problems**
 - 📚 Strong foundation in Data Structures & Algorithms, OOPs, DBMS, and Problem Solving
 
