@@ -46,8 +46,10 @@ A complete travel booking platform featuring destination management, package boo
 ---
 
 
-# 💡 Competitive Programming
+# 💡 Competitive Programming and Achievements
 
+- 🌟 **Selected – NXP Women in Tech (WIT), Batch 5**
+  | NXP Semiconductors | Selected among 21,500+ applicants across India
 - 🏆 **Flipkart GRiD 8.0 — Semifinalist** | National-level technology and coding challenge by Flipkart
 - 🏆 Winner, Girls Track — Code Arena (IIIT Lucknow Technical Fest)
 - ⭐ CodeChef: **2★ (Highest Rating: 1431)**
@@ -68,8 +70,7 @@ Contributed to **MissionSakhi** through multiple merged pull requests during FOS
 ---
 ---
 
-# 🏆 Certifications & Achievements
-
+# 🏆 Certifications 
 <p align="center">
   <a href="https://www.namespace.world/credentials/badges/6ef0aFLLvpXB" target="_blank">
     <img src="https://gvwkdvpdmjagdbincqmu.supabase.co/storage/v1/object/public/public-assets/credentials/templates/89f0c589-ef3d-414f-9a36-eda3feaa74c9.png"
