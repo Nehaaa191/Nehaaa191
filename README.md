@@ -52,8 +52,8 @@ A complete travel booking platform featuring destination management, package boo
   | NXP Semiconductors | Selected among 21,500+ applicants across India
 - 🏆 **Flipkart GRiD 8.0 — Semifinalist** | National-level technology and coding challenge by Flipkart
 - 🏆 Winner, Girls Track — Code Arena (IIIT Lucknow Technical Fest)
-- ⭐ CodeChef: **2★ (Highest Rating: 1431)**
-- 🏅 Codeforces Highest Rating: **971**
+- ⭐ CodeChef: **2★ (Highest Rating: 1440)**
+- 🏅 Codeforces Highest Rating: **1051**
 - 🧩 Solved **500+ algorithmic problems**
 - 📚 Strong foundation in Data Structures & Algorithms, OOPs, DBMS, and Problem Solving
 
